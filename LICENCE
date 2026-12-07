@@ -1,6 +1,6 @@
-{SOFTWARE_NAME} - SOURCE-AVAILABLE LICENSE
+GIS-ERP - SOURCE-AVAILABLE LICENSE
 Version 1.0
-Copyright (C) {YEAR} {COPYRIGHT_HOLDER}. All rights reserved.
+Copyright (C) 2026 GI-STANDARD. All rights reserved.
 
 THIS IS NOT AN OPEN SOURCE LICENSE.
 
@@ -12,13 +12,13 @@ Everything else requires a paid written license from section 4.
 
 1. WHAT THIS SOFTWARE IS
 
-"the Software" means the {SOFTWARE_NAME} project: all source code, database
+"the Software" means the GIS-ERP project: all source code, database
 schema, configuration, documentation, and build output in this repository, and
 every copy or modification of them.
 
 "you" means the person or organisation using the Software.
 
-"the Licensor" means {COPYRIGHT_HOLDER}, reachable at {CONTACT_EMAIL}.
+"the Licensor" means GI-STANDARD, reachable at #CONTACT_EMAIL.
 
 
 2. COMMERCIAL USE - DEFINED BROADLY
@@ -178,7 +178,3 @@ POSSIBILITY.
 
 
 CONTACT
-
-  {COMPANY_NAME}
-  {REPO_URL}
-  {CONTACT_EMAIL}
