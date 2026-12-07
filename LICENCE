@@ -1,184 +1,184 @@
-# {SOFTWARE_NAME} — Source-Available License
+{SOFTWARE_NAME} - SOURCE-AVAILABLE LICENSE
+Version 1.0
+Copyright (C) {YEAR} {COPYRIGHT_HOLDER}. All rights reserved.
 
-**Educational use free · Commercial use by written license only**
+THIS IS NOT AN OPEN SOURCE LICENSE.
 
-Version 1.0 — {YEAR} {COPYRIGHT_HOLDER}. All rights reserved.
+The source code is published so that it can be read and studied. Making it
+visible does not give anyone permission to use, run, copy, deploy, or sell it.
+Free use is limited to the narrow educational permission in section 3.
+Everything else requires a paid written license from section 4.
 
-> [!IMPORTANT]
-> **This is not an open-source license.** The source code is published so that it can be read
-> and studied. Public visibility does not grant permission to use, deploy, copy, or sell this
-> software. Read section 3 before using it in or for any business.
 
----
+1. WHAT THIS SOFTWARE IS
 
-## 1. Definitions
+"the Software" means the {SOFTWARE_NAME} project: all source code, database
+schema, configuration, documentation, and build output in this repository, and
+every copy or modification of them.
 
-**1.1 "the Software"** — the {SOFTWARE_NAME} project, including all source code, schema,
-configuration, prompts, documentation, and build artefacts in this repository and in any copy of
-it, whether verbatim or modified.
+"you" means the person or organisation using the Software.
 
-**1.2 "you"** — the individual or legal entity exercising rights under this document.
+"the Licensor" means {COPYRIGHT_HOLDER}, reachable at {CONTACT_EMAIL}.
 
-**1.3 "Commercial Use"** — any use of the Software that is not expressly permitted as Free Use
-under section 2. Commercial Use is defined broadly and includes, without limitation:
 
-- **(a)** running, installing, hosting, or operating the Software for, within, or in support of any
-  for-profit organisation, including for **internal operations** such as inventory, stock,
-  warehouse, factory, procurement, accounting, HR, point-of-sale, or logistics;
-- **(b)** **adapting the Software to a real business** — renaming or remapping its resources,
-  modules, fields, charts of accounts, stock items, workflows, or database structure so that it
-  fits a particular warehouse, factory, shop, or service operation;
-- **(c)** using the Software, unmodified or modified, to deliver work for a third party, including
-  **freelance, contract, consulting, implementation, integration, support, or training-for-hire
-  engagements**, whether or not a fee is charged for that engagement;
-- **(d)** offering the Software, or anything built on it, as a service, product, hosted instance,
-  module, add-on, or paid download;
-- **(e)** charging any fee at all in connection with the Software or a copy of it;
-- **(f)** deploying the Software at or on behalf of a non-profit, NGO, government body, hospital,
-  or school **where the Software operates that organisation's own business processes** — such use
-  requires a license under section 3 unless a written exception is granted.
+2. COMMERCIAL USE - DEFINED BROADLY
 
-**1.4 "Free Use"** — only the uses listed in section 2.
+Any use that is not clearly educational is commercial. Commercial use includes,
+without limitation:
 
-**1.5 "Educational Institution"** — a school, college, university, technical or vocational
-institute, or teaching programme that is recognised or registered under the education authority of
-its jurisdiction, and whose primary purpose is instruction. A training business whose primary
-purpose is delivering services to clients is not an Educational Institution.
+  (a) Running the Software for, inside, or in support of any business,
+      including for internal operations such as stock, inventory, warehouse,
+      factory, procurement, accounting, HR, billing, or logistics.
 
-**1.6 "Study Purpose"** — learning how the Software works: reading it, running it locally,
-modifying it to understand it, completing coursework or a thesis, or demonstrating it to enrolled
-students. Study Purpose explicitly **excludes** section 1.3(c) — a class assignment delivered to a
-real client becomes Commercial Use.
+  (b) Adapting the Software to a real business: renaming or remapping its
+      modules, fields, resources, stock items, accounts, or workflows so it
+      fits a particular warehouse, factory, shop, or service. This counts even
+      if the Software is never sold to anyone and is used only internally.
 
----
+  (c) Doing work for a client with the Software: freelance, contract,
+      consulting, implementation, integration, support, or paid training -
+      whether or not you charge the client anything for it.
 
-## 2. Free grant — Educational and Study Use
+  (d) Offering the Software, or anything built on it, as a service, product,
+      hosted instance, module, add-on, or download.
 
-Subject to sections 2.2, 2.3, and 4, {COPYRIGHT_HOLDER} grants you, at no charge, a non-exclusive,
-non-transferable, revocable license for Free Use only.
+  (e) Charging any fee connected to the Software or a copy of it.
 
-### 2.1 What is permitted
+  (f) Running the Software inside a non-profit, NGO, government office,
+      hospital, or school to operate that organisation's own business
+      processes. This is commercial and needs a license unless the Licensor
+      agrees otherwise in writing.
 
-**Educational Institutions.** An Educational Institution may install, run, and modify the Software
-to teach it, and may make it available to its enrolled students on institution-managed machines and
-in teaching laboratories.
+Modifying the Software does not create a right to use it. Rewriting it,
+porting it to another language or database, or rebuilding it from the schema
+produces a derivative work, and a derivative is the Software under this
+license. Copying code into a fresh project does not launder it.
 
-**Individuals.** Any individual may install, run, study, and modify the Software on their own
-machines for Study Purpose.
 
-**Students.** An enrolled student may copy and modify the Software for coursework, personal study,
-and non-published academic projects.
+3. FREE USE - EDUCATIONAL ONLY
 
-**Classroom sharing.** A teacher may distribute copies — including modified teaching copies — to the
-students of a single course they teach, within that institution. This is the only permitted
-distribution to third parties, and it does not extend outside the enrolled cohort.
+The Licensor grants, at no charge, a revocable, non-exclusive,
+non-transferable permission limited to the following.
 
-### 2.2 Conditions of the free grant
+3.1 Who qualifies
+  - A recognised or registered teaching institution: school, college,
+    university, technical or vocational institute, or teaching programme whose
+    main purpose is instruction. A training company that mainly delivers
+    services to clients does not qualify.
+  - An individual studying the Software to understand how it works.
+  - An enrolled student, for coursework and academic projects.
 
-You must, in every permitted use:
+3.2 What they may do
+  - Read, install, run, and modify the Software to learn from it or teach it.
+  - Make it available to enrolled students on institution-managed machines,
+    laboratories, and course setups.
+  - A teacher may share copies, including modified teaching copies, with the
+    students of one course they teach at that institution. This is the only
+    permitted sharing, and it does not reach anyone outside that class.
 
-- **(a) Attribute in every lecture, session, or course module** in which the Software appears. A
-  spoken or displayed statement of the following form is required, in slides, handouts, or the
-  course page:
+3.3 Conditions. These are part of the permission, not courtesies.
+  (a) Credit the Licensor in every lecture, session, or course module where
+      the Software appears. In slides, handouts, or the course page, state:
+      "This software is provided by {COMPANY_NAME} - {REPO_URL}"
+  (b) Keep this license and all copyright notices intact in every copy.
+  (c) Mark modified files with what changed and when.
+  (d) Do not remove, obscure, or overwrite any identifying marker the Licensor
+      has placed in the code, schema, or output.
+  (e) Tell anyone you share it with that commercial use is not free and that a
+      license is available from {CONTACT_EMAIL}.
 
-  ```text
-  This software is provided by {COMPANY_NAME} — {REPO_URL}
-  ```
+3.4 Never permitted without a paid license
+  Selling, sublicensing, re-publishing, mirroring to another repository or
+  marketplace, removing attribution, using the {COMPANY_NAME} name or logo
+  beyond the credit required above, or any use listed in section 2.
 
-- **(b)** Keep all copyright, legal notices, and this license text intact in the source and in
-  every copy you make.
-- **(c)** Mark any file you have modified, with what changed and when.
-- **(d)** Not remove, obscure, or overwrite any identifying marker placed by the licensor in the
-  code, database structure, or generated output.
-- **(e)** State, wherever you share the Software inside a course, that it is **not free for
-  commercial use** and that a commercial license is available from {CONTACT_EMAIL}.
+3.5 A student project that starts earning money
+  The permission lasts only while the use stays non-commercial. If a student or
+  institution later runs it for a business, offers it to a client, or makes any
+  money from it, a license under section 4 must be obtained first.
 
-### 2.3 What the free grant never covers
 
-No right is granted to: sell, sublicense, or re-publish the Software publicly; place it on any
-marketplace, store, file host, or repository other than the licensor's own; remove attribution; use
-the {COMPANY_NAME} name, logo, or product names except as required by 2.2(a); file a patent claim
-against the Software; or use it for any purpose in section 1.3.
+4. COMMERCIAL LICENSE - HOW TO OBTAIN
 
-### 2.4 Student projects that later earn money
+There is no free commercial tier and no free freelance tier. Use described in
+section 2 is unlicensed until you and the Licensor sign a written commercial
+license.
 
-A project built for Study Purpose stays free of charge only while it is not used commercially. If a
-student or institution later operates it for a business, offers it to a client, or monetises it in
-any way, a written license under section 3 must be obtained **before** that change of use.
+To request one, email {CONTACT_EMAIL} with:
+  - what the Software will be used for,
+  - which organisation will operate it,
+  - how many users, sites, or branches are involved.
 
----
+Pricing, payment terms, and support are quoted per enquiry and are not
+published here.
 
-## 3. Commercial use requires a paid license
+Until an agreement is signed, all rights are reserved. No license is implied by
+the Software being public, by the Licensor knowing about a use, or by the
+Licensor saying nothing about it.
 
-There is no free commercial tier and no freelance tier. Any use falling under section 1.3 is
-unlicensed until you and {COPYRIGHT_HOLDER} sign a written commercial license.
 
-**To obtain one:** email {CONTACT_EMAIL} with what the Software will be used for, which organisation
-will operate it, and how many users or sites are involved. Pricing, payment terms, and support are
-quoted individually and are not published in this document.
+5. CONTRIBUTIONS
 
-> [!NOTE]
-> **Modifying the Software does not create a license.** Changing field names, remapping resources,
-> rewriting modules, porting it to another language or database, or generating a derivative from the
-> schema **all still require a paid license** if the result is used for any business operation.
-> Copying the code into a new project does not launder it — a derivative is the Software for the
-> purposes of this license.
+Contributing does not give you any rights beyond this document and does not
+transfer copyright. By submitting a contribution you license it to the Licensor
+for use in the Software in any way, and you confirm it is original and that you
+have the right to submit it. Work contributed under an employer or a client
+needs their permission first.
 
-Until a commercial agreement is signed, all rights are reserved and no implied license arises from
-the Software being publicly visible, from the licensor being informed of a use, or from the
-licensor's silence.
 
----
+6. TERMINATION
 
-## 4. Contributions
+The free permission in section 3 ends automatically, with no notice, if you
+break any condition in it - including failing the credit requirement or
+crossing into commercial use. On termination, delete all copies and stop all
+use immediately. This does not affect a signed commercial license, nor the
+permissions of others who received the Software lawfully on their own. The
+Licensor may withdraw the free permission from any party at any time with
+notice. Sections 2, 4, 6, 7, and 8 survive termination.
 
-Contributing to this repository does not transfer copyright to you and does not grant you any wider
-rights than this document. By submitting a contribution you license it to {COPYRIGHT_HOLDER} for use
-in the Software in any way, and you confirm you have the right to do so and that your contribution
-is original. Contributions made in the course of paid work for an employer or client require that
-employer's or client's permission.
 
----
+7. NO WARRANTY
 
-## 5. Termination
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING THE IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
 
-The free grant in section 2 ends automatically and without notice if you breach any of its
-conditions, including by failing to attribute under 2.2(a) or by crossing into Commercial Use. On
-termination you must delete all copies and stop all use immediately. Termination does not affect any
-commercial license already signed, and it does not terminate the licenses of other parties who
-received the Software lawfully and independently. The licensor may withdraw the free grant for a
-given party at any time, with notice. Sections 1, 3, 5, 6, and 7 survive termination.
+THE LICENSOR DOES NOT WARRANT THAT THE SOFTWARE IS ACCURATE, SECURE, OR SUITABLE
+FOR ANY TASK, AND EXPRESSLY DISCLAIMS ALL LIABILITY FOR THE CORRECTNESS OF ANY
+ACCOUNTING, INVENTORY, FINANCIAL, OR BUSINESS DATA IT PRODUCES. YOU ARE
+RESPONSIBLE FOR VERIFYING EVERY FIGURE IT GENERATES.
 
----
+IN NO EVENT SHALL {COPYRIGHT_HOLDER} BE LIABLE FOR ANY DIRECT, INDIRECT,
+INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES - INCLUDING LOST
+PROFITS, LOST OR CORRUPTED DATA, BUSINESS INTERRUPTION, OR RECONSTRUCTION COSTS
+- ARISING FROM USE OF OR INABILITY TO USE THE SOFTWARE, EVEN IF ADVISED OF THE
+POSSIBILITY.
 
-## 6. Disclaimer of warranty and limitation of liability
 
-> [!WARNING]
-> THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT
-> NOT LIMITED TO THE IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND
-> NON-INFRINGEMENT. {COPYRIGHT_HOLDER} DOES NOT WARRANT THAT THE SOFTWARE IS ACCURATE, SECURE, OR
-> SUITABLE FOR ANY TASK, AND EXPRESSLY DISCLAIMS LIABILITY FOR THE CORRECTNESS OF ACCOUNTING,
-> INVENTORY, OR BUSINESS DATA IT PRODUCES. YOU ARE RESPONSIBLE FOR VERIFYING ANY FIGURE IT
-> GENERATES.
->
-> IN NO EVENT SHALL {COPYRIGHT_HOLDER} BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL,
-> CONSEQUENTIAL, OR PUNITIVE DAMAGES — INCLUDING LOST PROFITS, LOST OR CORRUPTED DATA, BUSINESS
-> INTERRUPTION, OR RECONSTRUCTION COSTS — ARISING FROM USE OF OR INABILITY TO USE THE SOFTWARE, EVEN
-> IF ADVISED OF THE POSSIBILITY.
+8. GENERAL
 
----
+8.1 Governing law: the laws of {JURISDICTION}, excluding conflict-of-law rules.
 
-## 7. General
+8.2 Interpretation: if it is unclear whether a use is educational, it is not.
+    All doubt resolves in favour of section 4. Ask {CONTACT_EMAIL} before
+    deploying, not after.
 
-| Clause | Effect |
-| --- | --- |
-| **7.1 Governing law** | Governed by the laws of {JURISDICTION}, excluding its conflict-of-law rules. |
-| **7.2 Interpretation** | Where the scope of a use is unclear, it is **not** Free Use. Any doubt resolves in favour of section 3 — ask {CONTACT_EMAIL} before deploying, not after. |
-| **7.3 Severability** | If any provision is held unenforceable, the remainder continues in effect and that provision is replaced by the closest enforceable term reflecting its intent. |
-| **7.4 Amendments** | The licensor may publish new versions in this repository. You remain under the version you received unless you adopt a newer one. |
-| **7.5 Waiver** | Failure to enforce a term is not a waiver of it, and does not create a license for anyone. |
-| **7.6 Trademarks** | Nothing here grants permission to use {COMPANY_NAME}'s names, logos, or branding beyond the attribution required by 2.2(a). |
+8.3 Severability: if any part is unenforceable, the rest stands and that part
+    is replaced by the closest valid term reflecting the same intent.
 
----
+8.4 Amendments: the Licensor may publish new versions of this license in the
+    repository. You remain under the version you received unless you adopt a
+    newer one.
 
-© {YEAR} {COPYRIGHT_HOLDER} · {REPO_URL} · {CONTACT_EMAIL}
+8.5 No waiver: the Licensor not enforcing a term does not waive it and creates
+    no license for anyone.
+
+8.6 Trademarks: nothing here grants any right to {COMPANY_NAME} names, logos,
+    or branding beyond the credit required by 3.3(a).
+
+
+CONTACT
+
+  {COMPANY_NAME}
+  {REPO_URL}
+  {CONTACT_EMAIL}
